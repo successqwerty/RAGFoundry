@@ -1,5 +1,9 @@
 # RAGFoundry
 
+[![Python tests](https://github.com/successqwerty/RAGFoundry/actions/workflows/tests.yml/badge.svg)](https://github.com/successqwerty/RAGFoundry/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Early-stage, resource-conscious document intelligence framework. Contributions and feedback are welcome. See [Contributing](CONTRIBUTING.md), [Roadmap](ROADMAP.md), and [License](LICENSE).
+
 RAGFoundry is an AI-powered document intelligence and **Retrieval-Augmented Generation (RAG)** web application. It enables users to upload private documents, index them into dense vector stores, retrieve context-relevant information, and generate grounded answers using either local offline models (via Ollama) or cloud models (via Google Gemini BYOK).
 
 ### What It Does
@@ -179,7 +183,7 @@ RAGFoundry/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/successqwerty/RAGFoundry.git
 cd RAGFoundry
 ```
 
